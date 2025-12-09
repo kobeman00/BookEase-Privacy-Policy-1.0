@@ -1,0 +1,189 @@
+📘 BookEase Privacy Policy
+
+BookEase is committed to protecting the privacy and security of all users, librarians, and administrators who use the BookEase Public Library Management System. This Privacy Policy explains how the application collects, uses, stores, and protects personal data in accordance with common data protection standards and responsible data-handling practices.
+
+1. Information We Collect
+
+BookEase collects only the information necessary for providing secure and efficient library services.
+
+1.1 Personal Information
+
+Full Name
+
+Email Address
+
+Username and Password
+
+Contact Information (optional depending on library policy)
+
+1.2 Biometric Information
+
+Fingerprint Authentication Data
+BookEase does not store actual fingerprint images or raw biometric data.
+Authentication is handled securely by the user’s device using Android’s biometric API.
+
+1.3 Admin Security Information
+
+Admin Access Code
+Used solely to authorize librarian access to administrative features.
+The code is encrypted and never shared publicly.
+
+1.4 Book Transaction Data
+
+Borrowed and returned books
+
+Due dates and overdue status
+
+Payment records (overdue fines)
+
+1.5 Device & Usage Information
+
+Device model
+
+Operating system version
+
+App usage logs
+
+Error reports
+
+1.6 Location Information
+
+Approximate location when using Google Maps to locate the library.
+BookEase does not track continuous GPS location.
+
+2. How We Use Your Information
+
+BookEase uses collected data only for the following purposes:
+
+2.1 Application Functionality
+
+Logging in using fingerprint or password
+
+Borrowing, returning, and managing books
+
+Verifying Admin identity using Admin Access Code
+
+Processing overdue fine payments
+
+Displaying library location via Google Maps
+
+2.2 System Improvement
+
+Enhancing app performance
+
+Fixing bugs and errors
+
+Improving features based on user behavior
+
+2.3 Security
+
+Protecting user accounts
+
+Preventing unauthorized access
+
+Securing administrative operations
+
+BookEase never sells, rents, or shares personal information with third parties for commercial purposes.
+
+3. Data Storage and Security
+
+BookEase uses Firebase Cloud Database for secure data storage and synchronization.
+
+Security Measures:
+
+Encrypted database communication
+
+Secure Firebase Authentication
+
+Admin Access Code encryption
+
+No storage of raw biometric data
+
+Restricted access levels (User vs. Admin)
+
+Only authorized administrators may access system logs and inventory management.
+
+4. Online Payments
+
+When users pay overdue fines through the app:
+
+Payment information is processed through a secured third-party payment gateway.
+
+BookEase never stores credit/debit card numbers or sensitive payment details.
+
+Only payment confirmation data is saved for transaction history.
+
+5. Data Sharing and Disclosure
+
+BookEase may share limited data only in the following cases:
+
+5.1 Legal Compliance
+
+If required by:
+
+Law
+
+Court order
+
+Government request
+
+5.2 Service Providers
+
+Used only for:
+
+Authentication (Firebase)
+
+Cloud storage
+
+Payment processing
+
+Map services
+
+These providers follow strict privacy and security standards.
+
+6. User Rights
+
+Users of BookEase have the right to:
+
+Access their personal information
+
+Request correction of inaccurate data
+
+Request deletion of their account (subject to library policies)
+
+Decline optional data collection
+
+Use the app without sharing their location (Maps feature may be limited)
+
+7. Children’s Privacy
+
+BookEase is intended for general library users, including minors who are supervised under public library policies.
+No unnecessary personal information is collected from children.
+
+8. Data Retention
+
+BookEase retains data only for as long as necessary for:
+
+Library operations
+
+User transaction history
+
+Administrative auditing
+
+Data may be deleted upon request following library verification procedures.
+
+9. Changes to This Privacy Policy
+
+BookEase may update this Privacy Policy to reflect changes in:
+
+Features
+
+Legal requirements
+
+Security standards
+
+Users will be notified of significant updates.
+
+10. Contact Information
+
+For concerns, inquiries, or privacy-related questions, users may contact the library administration or the BookEase support team:
